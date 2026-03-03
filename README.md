@@ -7,6 +7,7 @@ QQ 农场全自动挂机管理平台 — 多账号、可视化、实时控制
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![release](https://img.shields.io/badge/release-v2.0.0-green.svg)](package.json) [![node](https://img.shields.io/badge/node-%3E%3D16-brightgreen.svg)](https://nodejs.org) [![vue](https://img.shields.io/badge/vue-3.5-42b883.svg)](https://vuejs.org)
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/deploy?referralCode=manus&remoteRepo=https://github.com/myisiceblock/qq-farm-bot)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/myisiceblock/qq-farm-bot)
 
 </div>
 

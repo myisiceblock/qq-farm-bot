@@ -1,0 +1,11 @@
+[build]
+  publish = "web/dist"
+  command = "npm run setup && npm run build:web"
+
+# The backend (server/index.js) would need to be refactored into Netlify Functions
+# for full functionality, as Netlify primarily hosts static sites and serverless functions.
+# Persistent SQLite database is not directly supported.
+
+# Example for a Netlify Function (requires refactoring the backend):
+# [functions]
+#   directory = "netlify/functions"
